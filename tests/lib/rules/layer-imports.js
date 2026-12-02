@@ -48,6 +48,13 @@ ruleTester.run("layer-imports", rule, {
       code: "import { useRef } from 'react'",
       errors: []
     },
+    {
+      filename: 'C:\\Users\\rosti\\Desktop\\projects\\blog-app\\config\\babel\\babelRemovePropsPlugin.ts',
+      code: "import type { PluginItem } from '@babel/core';",
+      // eslint-disable-next-line node/no-unpublished-require -- The parser is a test-only dependency.
+      parser: require.resolve("@typescript-eslint/parser"),
+      errors: []
+    }
   ],
 
   invalid: [
