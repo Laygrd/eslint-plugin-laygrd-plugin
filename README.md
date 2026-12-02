@@ -49,6 +49,12 @@ Then configure the rules you want to use under the rules section.
                 alias: '@',
                 testFilesPatterns: ['**/\*.test.*', '**/\*.stories.*', '**/StoreDecorator.tsx'],
             }
+        ],
+        "laygrd-plugin/layer-imports": ['error, 
+            {
+                alias: '@',
+                ignoreImportPatterns: ['**/StoreProvider'],
+            }
         ]
     }
 }
